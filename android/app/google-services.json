@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "312561555636",
+    "project_id": "wahba-store",
+    "storage_bucket": "wahba-store.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:312561555636:android:0a09cf85cfa4c40af19fe1",
+        "android_client_info": {
+          "package_name": "com.example.wahba_store"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "312561555636-290f80s9ui8qv8d4vfm9argpaeet4sql.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.wahba_store",
+            "certificate_hash": "dd50d0920c49f713ed811bc3fc46e7f0069b3c21"
+          }
+        },
+        {
+          "client_id": "312561555636-8h9fvsiiik1pdj057vuo4ube01goa6vo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1vsUOoPPzPftScICQScR3xxsxX-KQPak"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "312561555636-8h9fvsiiik1pdj057vuo4ube01goa6vo.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "312561555636-3ukjve966ahblicusmnmvcgfigqaq0ae.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.wahbaStore"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:312561555636:android:da44b3d7957a9e37f19fe1",
+        "android_client_info": {
+          "package_name": "com.example.wahba_store_admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "312561555636-8h9fvsiiik1pdj057vuo4ube01goa6vo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1vsUOoPPzPftScICQScR3xxsxX-KQPak"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "312561555636-8h9fvsiiik1pdj057vuo4ube01goa6vo.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "312561555636-3ukjve966ahblicusmnmvcgfigqaq0ae.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.wahbaStore"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

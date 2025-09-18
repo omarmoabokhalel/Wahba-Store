@@ -1,0 +1,78 @@
+name: wahba_store
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  awesome_icons: ^1.1.0
+  carousel_slider: ^5.1.1
+  cloud_firestore: ^6.0.1
+  cupertino_icons: ^1.0.8
+  easy_localization: ^3.0.8
+  firebase_auth: ^6.0.2
+  firebase_core: ^4.1.0
+  firebase_messaging: ^16.0.1
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  flutter_launcher_icons: ^0.14.4
+  flutter_local_notifications: ^17.2.1
+  restart_app: ^1.2.1
+  font_awesome_flutter: ^10.10.0
+  google_fonts: ^6.3.1
+  google_sign_in: ^6.2.1
+  http: ^1.5.0
+  image_picker: ^1.2.0
+  lucide_icons: ^0.257.0
+  permission_handler: ^12.0.1
+  url_launcher: ^6.3.2
+  webview_flutter: ^4.7.0
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/images/
+    - assets/translations/
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: PrimaryFont
+  #     fonts:
+  #       - asset: assets/fonts/PlayfairDisplay-VariableFont_wght.ttf
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
+flutter_launcher_icons:
+  android: true # Or true for default Android icons
+  ios: true
+  image_path: "assets/images/app_icon.png" # Path to your icon image
